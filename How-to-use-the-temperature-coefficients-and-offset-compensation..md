@@ -33,6 +33,7 @@ Example:
 `FT_OFFSET` : group indicating that the offset are to be used when using the `usePreEstimatedOffset` rpc command.
 Inside the group the name of the sensors followed by its coefficients should be indicated as a parameter with the name of the sensor.
 
+Example:
 ```
         <group name="FT_OFFSET">
               <param name="l_leg_ft_sensor">(24.8009  , -6.2369 , -62.0044 , -0.0588 ,  -0.2425  ,  0.1253)</param>
